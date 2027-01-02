@@ -3,7 +3,7 @@ module github.com/Gaardsholt/tflint-ruleset-trailing-comma
 go 1.25.1
 
 require (
-	github.com/hashicorp/hcl/v2 v2.25.0
+	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/terraform-linters/tflint-plugin-sdk v0.25.0
 )
 
